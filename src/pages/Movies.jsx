@@ -14,7 +14,7 @@ function Movies() {
   const [totalResults, setTotalResults] = useState(0);
 
   useEffect(() => {
-    fetch(`http://www.omdbapi.com/?s=${search}&page=${page}&apikey=d686130`)
+    fetch(`https://www.omdbapi.com/?s=${search}&page=${page}&apikey=d686130`)
       .then((res) => res.json())
       .then((data) => {
         setMovies(data.Search || []);
